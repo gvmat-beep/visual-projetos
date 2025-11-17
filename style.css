@@ -1,0 +1,124 @@
+/* --- Configuração Global e Fontes --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --bg-dark: #3e344e;
+    --bg-light-dark: rgb(125, 108, 151);
+    --text-primary: #e0e0e0;
+    --text-secondary: #aaaaaa;
+    --accent-color: #b700ff;
+    --bg-btn: #910aeb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    line-height: 1.6;
+
+    font-family: "Delius", cursive;
+    font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* --- Seções Alternadas --- */
+.section-darker {
+    background-color: var(--bg-light-dark);
+}
+
+section {
+    margin-top: 50px;
+    padding: 6rem 0;
+}
+
+/* --- Navbar "Glassmorphism" --- */
+.navbar-glass {
+    background: rgba(151, 140, 189, 0.7); /* Fundo escuro semi-transparente */
+    /*background-color: #2c322d71;*/
+    backdrop-filter: blur(10px); /* O efeito de desfoque */
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.3s ease;
+}
+
+.nav-link {
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+
+/* --- Cards de Projeto (Glassmorphism) --- */
+.project-card {
+    background: rgba(40, 40, 40, 0.5);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    height: 100%; /* Garante que os cards tenham a mesma altura */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);    
+    border-bottom: solid #851aff;
+
+}
+
+.project-card .card-tags {
+    margin-top: auto; /* Empurra os botões para o final */
+    padding-top: 1rem;
+}
+
+/* --- Animação de Fade-in no Scroll --- */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*Imagens projetos*/
+.projeto-img{
+    border-radius: 5%;
+    height: 200px;
+    width: auto;
+    border: solid 2px #fff;
+    margin-bottom: 3%;
+}
+
+/*formatação do link*/
+.link-none{
+    text-decoration: none;
+    color: #fff;
+}
+
+/* --- Rodapé --- */
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-social {
+    color: var(--text-secondary);
+    font-size: 2rem;
+    transition: color 0.2s ease;
+}
+
+.btn-social:hover {
+    color: var(--accent-color);
+}
